@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>LS Midnight - Wiki</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:Inter, sans-serif;
+    background:#0e0f11;
+    color:#e6e6e6;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    position:fixed;
+    width:260px;
+    height:100vh;
+    background:#111315;
+    padding:25px 15px;
+    border-right:1px solid #222;
+}
+
+.logo{
+    font-weight:700;
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.menu a{
+    display:block;
+    padding:10px 15px;
+    color:#bfbfbf;
+    text-decoration:none;
+    border-radius:8px;
+    margin-bottom:5px;
+    transition:.2s;
+}
+
+.menu a:hover{background:#1a1c1f;color:#fff}
+.menu a.active{
+    background:#1e2430;
+    color:#5da9ff;
+}
+
+/* ===== MAIN ===== */
+.main{
+    margin-left:260px;
+    padding:30px 60px;
+}
+
+/* Search bar */
+.search{
+    width:350px;
+    background:#14161a;
+    border:1px solid #2a2d31;
+    border-radius:8px;
+    padding:10px 15px;
+    color:white;
+    margin-bottom:25px;
+}
+
+/* Banner */
+.banner{
+    width:100%;
+    height:220px;
+    border-radius:14px;
+    background:linear-gradient(120deg,#5c1cff,#b800ff,#ff2fd3);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:30px;
+}
+
+.banner h1{
+    font-size:70px;
+    font-weight:700;
+    color:white;
+    letter-spacing:3px;
+}
+
+/* Content */
+h2{
+    font-size:28px;
+    margin:20px 0;
+}
+
+h3{
+    margin-top:30px;
+    font-size:24px;
+}
+
+p{
+    color:#bfbfbf;
+    margin:12px 0;
+    line-height:1.6;
+}
+
+/* Cards */
+.card{
+    border:1px solid #2a2d31;
+    border-radius:10px;
+    padding:18px;
+    margin-top:20px;
+    background:#131518;
+    transition:.2s;
+}
+.card:hover{background:#1a1c1f}
+
+/* Footer text */
+.update{
+    color:#888;
+    margin-top:25px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <div class="logo">📝 LS Midnight - REGLEMENT</div>
+
+    <div class="menu">
+        <a class="active" href="#">👋 Bienvenue</a>
+        <a href="#">📚 Règlement</a>
+        <a href="#">🟢 Règlement RP</a>
+        <a href="#">🔴 Règlement HRP</a>
+        <a href="#">💀 Règlement illégal</a>
+        <a href="#">☎️ Conseil & Déconseil</a>
+        <a href="#">📖 Lexique</a>
+        <a href="#">🧠 Mentalité LS Midnight</a>
+        <a href="#">🌍 Lore Global du Serveur</a>
+        <a href="#">🏠 Quartier</a>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+    <input class="search" placeholder="🔎 Search...">
+
+    <div class="banner">
+        <h1>LS Midnight</h1>
+    </div>
+
+    <h2>👋 Bienvenue</h2>
+
+    <h3>Mais qu'est-ce que ce Wiki ?</h3>
+    <p>Ce Wiki a pour but d'être un précieux support pour vos sessions de jeu sur le serveur.</p>
+    <p>Règlement, lore, informations : tout se trouve ici. Prenez le temps de bien le consulter.</p>
+
+    <h3>Comment naviguer à travers le Wiki ?</h3>
+    <p>Sur votre gauche, vous trouverez une barre de navigation avec toutes les catégories.</p>
+    <p>Nous vous conseillons de lire les pages importantes ci-dessous en priorité.</p>
+
+    <div class="card">🌍 Lore Global du Serveur →</div>
+    <div class="card">📚 Règlement →</div>
+
+    <div class="update">Last updated 2 months ago</div>
+
+</div>
+
+</body>
+</html>
